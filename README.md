@@ -7,3 +7,6 @@
 |**L**| `EmailNotificationService` and `SmsNotificationService` are fully interchangeable; `OrderProcessor` works correctly with either |
 |**I**| `NotificationService` and `InvoiceService` are separate, focused interfaces — clients depend only on what they use |
 |**D**| `OrderProcessor` depends on `NotificationService` and `InvoiceService` interfaces, not on concrete classes; implementations are injected at the `OrderTest` entry point |
+
+## UML Class Diagram
+![Alt text](SolidPrinciples.jpeg)
